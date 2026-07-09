@@ -19,6 +19,7 @@ extends CharacterBody2D
 @onready var pivot:= $Pivot
 @onready var stamina_bar:= $StaminaBar
 @onready var player_animations:= $Pivot/AnimatedSprite2D
+@onready var mouse_stop_timer:= $MouseStop
 
 
 var current_stamina: float
@@ -30,6 +31,7 @@ func _ready() -> void:
 	current_stamina = max_stamina
 	stamina_bar.max_value = max_stamina
 	stamina_bar.value = current_stamina
+	mouse_stop_timer.timeout.connect(_on_mouse_stop_timeout)
 
 
 func _physics_process(delta: float) -> void:
@@ -54,7 +56,7 @@ func _physics_process(delta: float) -> void:
 		player_animations.play("default")
 		player_animations.stop()
 	# 4. Apply the smooth rotation to the sword
-	pivot.rotation = lerp_angle(pivot.rotation, target_angle, swing_speed * delta)
+	pivot.rotation = lerp(pivot.rotation, target_angle, swing_speed * delta)
 	
 	
 	# Get the input direction and handle the movement/deceleration.
@@ -72,6 +74,12 @@ func _unhandled_input(event: InputEvent) -> void:
 	# Check if the movement is mouse
 	if event is InputEventMouseMotion:
 		mouse_delta = event.relative
+		mouse_stop_timer.start()
+		
+
+
+func _on_mouse_stop_timeout() -> void:
+	mouse_delta = Vector2.ZERO
 
 
 func drain_swing_stamina(distance: float) -> void:

@@ -102,4 +102,8 @@ size_flags_horizontal = 4
 size_flags_vertical = 4
 show_percentage = false
 
+[node name="MouseStop" type="Timer" parent="." unique_id=895700883]
+wait_time = 0.1
+one_shot = true
+
 [connection signal="area_entered" from="Pivot/sword" to="." method="_on_sword_body_entered"]
