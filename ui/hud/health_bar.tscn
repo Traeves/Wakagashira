@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://b51k2mgrhmcjp"]
 
-[ext_resource type="Script" uid="uid://bvxotsc1pcbwl" path="res://ui/health_bar.gd" id="1_rwxrv"]
+[ext_resource type="Script" uid="uid://bvxotsc1pcbwl" path="res://ui/hud/health_bar.gd" id="1_jrjpd"]
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_6htnt"]
 
@@ -34,7 +34,7 @@ theme_override_styles/background = SubResource("StyleBoxEmpty_6htnt")
 theme_override_styles/fill = SubResource("StyleBoxFlat_rwxrv")
 value = 60.0
 show_percentage = false
-script = ExtResource("1_rwxrv")
+script = ExtResource("1_jrjpd")
 
 [node name="DamageBar" type="ProgressBar" parent="." unique_id=1934904409]
 z_index = -1

@@ -4,7 +4,7 @@
 [ext_resource type="PackedScene" uid="uid://cfithnwx1ettw" path="res://entities/bullets/bullet.tscn" id="2_twyc1"]
 [ext_resource type="Texture2D" uid="uid://61jjbdxyhxgh" path="res://entities/player/sprites/placeholder_player.png" id="3_w4yt1"]
 [ext_resource type="Texture2D" uid="uid://bkil62c1i7gpu" path="res://entities/enemies/sprites/yakuza_gun-Sheet.png" id="4_twyc1"]
-[ext_resource type="PackedScene" uid="uid://b51k2mgrhmcjp" path="res://ui/health_bar.tscn" id="5_twyc1"]
+[ext_resource type="PackedScene" uid="uid://b51k2mgrhmcjp" path="res://ui/hud/health_bar.tscn" id="5_twyc1"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_yf5fn"]
 radius = 32.0

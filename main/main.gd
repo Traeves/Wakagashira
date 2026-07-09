@@ -8,6 +8,7 @@ extends Node
 func _ready() -> void:
 	scene_manager.load_environment(scene_manager.GameLevel.MAIN_MENU)
 
+
 func _input(event: InputEvent) -> void:
 	if event.is_action_pressed("toggle_capture"):
 		toggle_mouse_capture()
