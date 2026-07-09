@@ -54,6 +54,8 @@ func _physics_process(delta: float) -> void:
 func take_damage(damage: float) -> void:
 	enemy_animations.stop()
 	enemy_animations.play("hurt")
+	health -= damage
+	_set_health()
 	in_pain = true
 	
 	
@@ -99,12 +101,11 @@ func shoot():
 
 
 
-func _set_health(value: int) -> void:
+func _set_health() -> void:
 	healthbar.health = health
+	print(health)
 	
 
 
 func _on_hurtbox_body_entered(body: Node2D) -> void:
 	print("ouch")
-	health -= 20
-	_set_health(health)
