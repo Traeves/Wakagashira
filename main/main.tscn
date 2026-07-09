@@ -2,8 +2,8 @@
 
 [ext_resource type="Script" uid="uid://cya2ue40wf61i" path="res://main/scene_manager.gd" id="1_53q0u"]
 [ext_resource type="Script" uid="uid://i48cma87g5xi" path="res://main/main.gd" id="1_pjrb6"]
+[ext_resource type="PackedScene" uid="uid://bx1vhhj1mq7kx" path="res://ui/main_menu/main_menu.tscn" id="3_c651c"]
 [ext_resource type="PackedScene" uid="uid://busn1nrextnhf" path="res://levels/demo_scene.tscn" id="3_xwkvk"]
-[ext_resource type="PackedScene" uid="uid://c6schyyk68k6s" path="res://demo_scene_2.tscn" id="4_c651c"]
 
 [sub_resource type="Animation" id="Animation_53q0u"]
 length = 0.001
@@ -53,7 +53,7 @@ script = ExtResource("1_pjrb6")
 layer = 10
 script = ExtResource("1_53q0u")
 environment_host = NodePath("../EnvironmentHost")
-available_levels = Array[PackedScene]([ExtResource("3_xwkvk"), ExtResource("4_c651c")])
+available_levels = Array[PackedScene]([ExtResource("3_c651c"), ExtResource("3_xwkvk")])
 
 [node name="ColorRect" type="ColorRect" parent="SceneManager" unique_id=481294969]
 anchors_preset = 15
